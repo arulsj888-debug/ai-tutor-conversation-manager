@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+pydantic-settings
+asyncpg
+openai
+motor
+jinja2
+
+
+
+
+
+
+
+
